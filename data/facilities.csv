@@ -1,0 +1,11 @@
+facilityId,name,temperatureDeviation,vaccineQuantity,exposureDuration,importanceLevel
+1,Mumbai Central Storage,5.2,5000,3.5,5
+2,Delhi Distribution Hub,3.8,8000,2.0,5
+3,Chennai Cold Storage,1.5,3000,1.0,3
+4,Kolkata Vaccine Center,6.1,4500,4.2,4
+5,Bangalore Regional Depot,0.8,2000,0.5,2
+6,Hyderabad Pharma Hub,2.3,6000,1.8,4
+7,Pune Distribution Center,4.0,3500,2.5,3
+8,Ahmedabad Cold Chain,1.2,1500,0.8,2
+9,Jaipur Storage Facility,7.5,7000,5.0,5
+10,Lucknow Vaccine Depot,3.0,4000,2.0,3

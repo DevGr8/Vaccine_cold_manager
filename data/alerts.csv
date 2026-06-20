@@ -1,0 +1,10 @@
+alertId,facilityId,facilityName,severity,message,timestamp
+1,4,Kolkata Vaccine Center,LOW,Temperature violation at Facility 4: 1.5 C (deviation: 0.5 C),2025-06-01 08:15
+2,6,Hyderabad Pharma Hub,LOW,Temperature violation at Facility 6: 9.2 C (deviation: 1.2 C),2025-06-01 08:25
+3,9,Jaipur Storage Facility,HIGH,Temperature violation at Facility 9: 11.0 C (deviation: 3.0 C),2025-06-01 08:40
+4,2,Delhi Distribution Hub,LOW,Temperature violation at Facility 2: 8.5 C (deviation: 0.5 C),2025-06-01 08:55
+5,4,Kolkata Vaccine Center,MEDIUM,Temperature violation at Facility 4: 0.5 C (deviation: 1.5 C),2025-06-01 09:05
+6,7,Pune Distribution Center,LOW,Temperature violation at Facility 7: 1.0 C (deviation: 1.0 C),2025-06-01 09:20
+7,9,Jaipur Storage Facility,MEDIUM,Temperature violation at Facility 9: 10.5 C (deviation: 2.5 C),2025-06-01 09:30
+8,7,Pune Distribution Center,MEDIUM,Temperature violation at Facility 7: 9.8 C (deviation: 1.8 C),2025-06-01 10:10
+9,9,Jaipur Storage Facility,LOW,Temperature violation at Facility 9: 1.8 C (deviation: 0.2 C),2025-06-01 10:20
